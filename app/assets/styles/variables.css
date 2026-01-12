@@ -1,0 +1,33 @@
+:root {
+  --c-black: #000000;
+  --c-semi-black: #0d0d0d;
+  --c-light-blue: #DBEEFF;
+  --c-dark-blue: #006370;
+  --c-primary: #05d9e8;
+  --c-secondary: #a200ff;
+  --c-yellow: #FFEA00;
+  --c-red: #E10E22;
+  --c-white: #ffffff;
+  --c-graphite: #0b0e14;
+
+  --f-font-orbitron: 'Orbitron';
+  --f-font-inter: 'Inter';
+
+  --t-transition: 0.3s;
+  --s-border-radius: 0.4375rem;
+  --s-font-h1: 7rem;
+  --s-font-h1-mobile: 3rem;
+  --s-font-h2: 3rem;
+  --s-font-h2-mobile: 2rem;
+  --s-font-h3: 2rem;
+  --s-font-h3-mobile: 1.5rem;
+  --s-font-h4: 1.5rem;
+  --s-font-h4-mobile: 1.3125rem;
+  --s-font-p: 1.125rem;
+  --s-font-small: 0.875rem;
+  --s-font-cta: 1rem;
+  --s-margin: 2.5rem;
+  --s-margin-mobile: 1.5rem;
+  --s-padding: 6rem;
+  --s-padding-mobile: 1.5rem;
+}
